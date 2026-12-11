@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Loharkar's Family Hotel, Nagpur — 48-room green building hotel offering comfortable accommodation, pure vegetarian dining, a large banquet hall, and warm Indian hospitality."
+  />
+  <title>Loharkar's Family Hotel | Nagpur — Pure Vegetarian Hospitality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="anim-build">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =====================================================================
+       A. STICKY RESPONSIVE NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-mark" aria-label="Loharkar's Family Hotel, Nagpur — Home">
+        <svg class="brand-mark__emblem" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" stroke="currentColor" stroke-width="1.25" />
+          <path d="M12 28V14L20 9L28 14V28" stroke="currentColor" stroke-width="1.25" />
+          <path d="M16.5 28V20H23.5V28" stroke="currentColor" stroke-width="1.25" />
+          <circle cx="20" cy="14.5" r="1.5" fill="currentColor" />
+        </svg>
+        <span class="brand-mark__text">
+          <span class="brand-mark__title">Loharkar's</span>
+          <span class="brand-mark__sub">Family Hotel · Nagpur</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link is-active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="rooms.html" class="nav-link">Rooms</a></li>
+          <li><a href="dining.html" class="nav-link">Dining</a></li>
+          <li><a href="banquet.html" class="nav-link">Banquet</a></li>
+          <li><a href="offers.html" class="nav-link">Packages &amp; Offers</a></li>
+          <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html#booking" class="nav-cta">Book Your Stay</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer__header">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-mark__text">
+          <span class="brand-mark__title">Loharkar's</span>
+          <span class="brand-mark__sub">Family Hotel · Nagpur</span>
+        </span>
+      </a>
+      <button type="button" class="mobile-drawer__close" aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation Links">
+      <ul class="mobile-drawer__links">
+        <li><a href="index.html" class="mobile-drawer__link is-active">Home</a></li>
+        <li><a href="about.html" class="mobile-drawer__link">About Us</a></li>
+        <li><a href="rooms.html" class="mobile-drawer__link">Rooms</a></li>
+        <li><a href="dining.html" class="mobile-drawer__link">Dining</a></li>
+        <li><a href="banquet.html" class="mobile-drawer__link">Banquet</a></li>
+        <li><a href="offers.html" class="mobile-drawer__link">Packages &amp; Offers</a></li>
+        <li><a href="facilities.html" class="mobile-drawer__link">Facilities</a></li>
+        <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="mobile-drawer__footer">
+      <a href="contact.html#booking" class="btn btn--gold">Book Your Stay</a>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         B. HERO SECTION (Left-Aligned Minimal Copy + Spatial Scene Dock)
+         =================================================================== -->
+    <section class="hero" id="hero" aria-labelledby="hero-heading">
+      <div class="hero__media" aria-hidden="true">
+        <div class="hero__slide is-active" data-hero-slide="0">
+          <img
+            src="images/hero.jpg"
+            alt="Conceptual architectural exterior of Loharkar's Family Hotel surrounded by greenery"
+            class="hero__img"
+            loading="eager"
+          />
+        </div>
+        <div class="hero__slide" data-hero-slide="1">
+          <img
+            src="images/hotel.jpg"
+            alt="Sunlit green-building lobby and shaded interior courtyard at Loharkar's Family Hotel"
+            class="hero__img"
+            loading="eager"
+          />
+        </div>
+        <div class="hero__slide" data-hero-slide="2">
+          <img
+            src="images/rooms.jpg"
+            alt="Calm guest room interior with warm ivory linens and teakwood accents"
+            class="hero__img"
+            loading="lazy"
+          />
+        </div>
+        <div class="hero__slide" data-hero-slide="3">
+          <img
+            src="images/restaurant.jpg"
+            alt="Pure vegetarian Indian family restaurant interior"
+            class="hero__img"
+            loading="lazy"
+          />
+        </div>
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__graphics" aria-hidden="true">
+        <div class="hero__sun-glow"></div>
+        <div class="hero__arch-frame"></div>
+        <svg class="hero__mandala" viewBox="0 0 200 200" fill="none">
+          <circle cx="100" cy="100" r="92" stroke="currentColor" stroke-width="0.6" stroke-dasharray="4 4" />
+          <circle cx="100" cy="100" r="74" stroke="currentColor" stroke-width="0.7" />
+          <circle cx="100" cy="100" r="52" stroke="currentColor" stroke-width="0.6" />
+          <path d="M100 8 L112 44 L146 24 L132 60 L170 54 L144 82 L182 100 L144 118 L170 146 L132 140 L146 176 L112 156 L100 192 L88 156 L54 176 L68 140 L30 146 L56 118 L18 100 L56 82 L30 54 L68 60 L54 24 L88 44 Z" stroke="currentColor" stroke-width="0.6" />
+          <circle cx="100" cy="100" r="20" stroke="currentColor" stroke-width="0.8" />
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero__whisper" id="hero-whisper" aria-hidden="true">Step Inside Loharkar's.</div>
+
+        <div class="hero__layout">
+          <div class="hero__content" id="hero-content">
+            <span class="eyebrow hero__eyebrow" id="hero-eyebrow">Nagpur · India</span>
+            <h1 id="hero-heading" class="hero__heading">
+              <span class="hero__line"><span class="hero__line-inner" id="hero-line-1">Experience Indian Hospitality.</span></span>
+              <span class="hero__line"><span class="hero__line-inner" id="hero-line-2"><em>Discover Nagpur.</em></span></span>
+            </h1>
+            <p class="hero__subtext" id="hero-subtext">
+              48 rooms · Pure vegetarian · Green building sanctuary.
+            </p>
+          </div>
+
+          <!-- Direct Hero Booking Bar (Merged with Brand Palette) -->
+          <div class="hero-booking" id="hero-booking" role="region" aria-label="Direct Room Availability Enquiry">
+            <form class="booking-bar" id="hero-booking-bar" novalidate>
+              <!-- Overnight / Day Use Toggle -->
+              <div class="booking-bar__mode">
+                <div class="booking-bar__mode-labels">
+                  <span id="mode-label-overnight" class="is-selected">Overnight</span>
+                  <span id="mode-label-dayuse">Day Use</span>
+                </div>
+                <button
+                  type="button"
+                  class="mode-switch"
+                  id="stay-mode-toggle"
+                  role="switch"
+                  aria-checked="false"
+                  aria-label="Toggle between Overnight stay and Day Use room enquiry"
+                >
+                  <span class="mode-switch__knob"></span>
+                </button>
+              </div>
+
+              <!-- Room Tier -->
+              <div class="booking-bar__field">
+                <svg class="booking-bar__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M3 7v11m0-4h18m0 4v-8a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2" />
+                  <path d="M7 10V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v3" />
+                </svg>
+                <div class="booking-bar__meta">
+                  <label class="booking-bar__label" for="hb-tier">Room Tier</label>
+                  <select class="booking-bar__control" id="hb-tier" name="tier">
+                    <option value="Any of 48 Rooms">All 48 Rooms (Any Tier)</option>
+                    <option value="Normal Room">01 · Normal Room</option>
+                    <option value="Class Room">02 · Class Room</option>
+                    <option value="Upper Class Room">03 · Upper Class Room</option>
+                    <option value="Executive Room">04 · Executive Room</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Check-In (DD/MM/YYYY) -->
+              <div class="booking-bar__field">
+                <svg class="booking-bar__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                <div class="booking-bar__meta">
+                  <label class="booking-bar__label" for="hb-checkin">Check-In</label>
+                  <div class="date-display-wrap" data-date-wrap="hb-checkin">
+                    <span class="date-display-text" id="hb-checkin-display">10/12/2026</span>
+                    <input class="date-native-input" id="hb-checkin" name="checkin" type="date" required />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Check-Out (DD/MM/YYYY) -->
+              <div class="booking-bar__field">
+                <svg class="booking-bar__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <rect x="3" y="4" width="18" height="18" rx="2" />
+                  <line x1="16" y1="2" x2="16" y2="6" />
+                  <line x1="8" y1="2" x2="8" y2="6" />
+                  <line x1="3" y1="10" x2="21" y2="10" />
+                </svg>
+                <div class="booking-bar__meta">
+                  <label class="booking-bar__label" for="hb-checkout">Check-Out</label>
+                  <div class="date-display-wrap" data-date-wrap="hb-checkout">
+                    <span class="date-display-text" id="hb-checkout-display">11/12/2026</span>
+                    <input class="booking-bar__control date-native-input" id="hb-checkout" name="checkout" type="date" required />
+                  </div>
+                </div>
+              </div>
+
+              <!-- Travelers / Rooms Popover -->
+              <div class="booking-bar__field">
+                <svg class="booking-bar__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                <div class="booking-bar__meta">
+                  <span class="booking-bar__label">Travelers</span>
+                  <button
+                    type="button"
+                    class="booking-bar__control booking-bar__control--travelers"
+                    id="hb-travelers-trigger"
+                    aria-expanded="false"
+                    aria-controls="hb-travelers-popover"
+                  >
+                    2 Adults, 0 Children - 1 Room
+                  </button>
+                </div>
+
+                <div class="booking-popover" id="hb-travelers-popover" role="dialog" aria-label="Select guests and rooms">
+                  <div class="booking-popover__row">
+                    <div>
+                      <div class="booking-popover__title">Adults</div>
+                      <div class="booking-popover__sub">Ages 13+</div>
+                    </div>
+                    <div class="stepper">
+                      <button type="button" class="stepper__btn" data-step="adults:-1" aria-label="Decrease adults">&minus;</button>
+                      <span class="stepper__val" id="hb-adults-val">2</span>
+                      <button type="button" class="stepper__btn" data-step="adults:1" aria-label="Increase adults">+</button>
+                    </div>
+                  </div>
+                  <div class="booking-popover__row">
+                    <div>
+                      <div class="booking-popover__title">Children</div>
+                      <div class="booking-popover__sub">Ages 0–12</div>
+                    </div>
+                    <div class="stepper">
+                      <button type="button" class="stepper__btn" data-step="children:-1" aria-label="Decrease children">&minus;</button>
+                      <span class="stepper__val" id="hb-children-val">0</span>
+                      <button type="button" class="stepper__btn" data-step="children:1" aria-label="Increase children">+</button>
+                    </div>
+                  </div>
+                  <div class="booking-popover__row">
+                    <div>
+                      <div class="booking-popover__title">Rooms</div>
+                      <div class="booking-popover__sub">Max 48 rooms</div>
+                    </div>
+                    <div class="stepper">
+                      <button type="button" class="stepper__btn" data-step="rooms:-1" aria-label="Decrease rooms">&minus;</button>
+                      <span class="stepper__val" id="hb-rooms-val">1</span>
+                      <button type="button" class="stepper__btn" data-step="rooms:1" aria-label="Increase rooms">+</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Occasion / Code -->
+              <div class="booking-bar__field booking-bar__field--no-border">
+                <svg class="booking-bar__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z" />
+                  <line x1="7" y1="7" x2="7.01" y2="7" />
+                </svg>
+                <div class="booking-bar__meta">
+                  <label class="booking-bar__label" for="hb-promo">Occasion / Code</label>
+                  <input class="booking-bar__control" id="hb-promo" name="promo" type="text" placeholder="Optional" />
+                </div>
+              </div>
+
+              <button type="submit" class="booking-bar__submit">Check Availability</button>
+            </form>
+
+            <!-- Smooth Expanded Stay Enquiry Drawer -->
+            <div class="booking-bar-drawer" id="hb-drawer" aria-live="polite">
+              <div class="booking-bar-drawer__head">
+                <div>
+                  <span class="status-badge" style="margin-bottom: 0.45rem; border-color: var(--color-red); color: var(--color-red);">Stay Enquiry Preview</span>
+                  <div class="booking-bar-drawer__summary" id="hb-drawer-summary"></div>
+                </div>
+                <button type="button" class="booking-bar-drawer__close" id="hb-drawer-close">Close</button>
+              </div>
+
+              <form id="hb-quick-form" data-enquiry-form="booking" novalidate>
+                <input type="hidden" name="checkin" id="hb-hidden-checkin" />
+                <input type="hidden" name="checkout" id="hb-hidden-checkout" />
+                <input type="hidden" name="guests" id="hb-hidden-guests" />
+                <input type="hidden" name="roomRequirements" id="hb-hidden-tier" />
+                <input type="hidden" name="message" id="hb-hidden-message" />
+
+                <div class="booking-bar-drawer__grid">
+                  <div class="form-field">
+                    <label class="form-label" for="hb-q-name">Your Name *</label>
+                    <input class="form-input" id="hb-q-name" name="name" type="text" placeholder="Full name" required />
+                    <span class="form-error" aria-live="polite"></span>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="hb-q-phone">Phone *</label>
+                    <input class="form-input" id="hb-q-phone" name="phone" type="tel" placeholder="+91 XXXXX XXXXX" required />
+                    <span class="form-error" aria-live="polite"></span>
+                  </div>
+                  <div class="form-field">
+                    <label class="form-label" for="hb-q-email">Email *</label>
+                    <input class="form-input" id="hb-q-email" name="email" type="email" placeholder="you@example.com" required />
+                    <span class="form-error" aria-live="polite"></span>
+                  </div>
+                  <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+                    <button type="submit" class="btn btn--primary btn--sm">Send Enquiry</button>
+                    <a href="contact.html#booking" id="hb-full-form-link" class="btn btn--outline btn--sm">Full Form</a>
+                  </div>
+                </div>
+                <p class="form-disclaimer" id="hb-drawer-note" style="margin-top: 0.75rem;">
+                  Availability and nightly tariffs across our 48 rooms are confirmed directly by our front desk (no instant online charge or binding reservation yet).
+                </p>
+                <div class="form-feedback" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         C. WELCOME TO LOHARKAR'S HOTEL (DIRECT SHORT INTRO)
+         =================================================================== -->
+    <section id="welcome" class="section section--ivory">
+      <div class="container">
+        <div class="split reveal">
+          <div class="split__media">
+            <figure class="media-frame media-frame--tall">
+              <img
+                src="images/hotel.jpg"
+                alt="Conceptual architectural view of Loharkar's Family Hotel sunlit lobby and green courtyard"
+                loading="lazy"
+              />
+              <figcaption class="media-caption">
+                <span>Conceptual architectural visual — actual property photographs to follow.</span>
+                <span class="placeholder-tag">Green Building</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split__body">
+            <span class="eyebrow">Nagpur, Maharashtra</span>
+            <h2 class="section-title">Welcome to Loharkar's Hotel.</h2>
+            <div class="gold-rule"></div>
+            <p class="section-lead">
+              A serene, green-building hospitality sanctuary in the Nagpur region—created for
+              families, wedding guests, pilgrims, and business travellers seeking restful stays and
+              authentic 100% pure vegetarian Indian hospitality.
+            </p>
+            <p style="margin-top: 1rem; color: var(--color-charcoal-muted);">
+              Thoughtfully designed around natural daylight, shaded courtyards, and quiet comfort,
+              Loharkar's Family Hotel brings together forty-eight well-appointed rooms across four
+              tiers, a welcoming general-purpose vegetarian restaurant, and a spacious banquet hall
+              for memorable celebrations.
+            </p>
+            <ul class="editorial-list">
+              <li>Strictly 100% pure vegetarian dining and an alcohol-free family atmosphere throughout the property.</li>
+              <li>Built on green-building principles tailored to Central India's climate for natural warmth and calm.</li>
+              <li>Convenient hospitality base connecting leisure, corporate, and family guests across the Nagpur region.</li>
+            </ul>
+            <div style="margin-top: 1.5rem;">
+              <a href="about.html" class="btn btn--outline">Read Our Story</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         D. ROOM BOOKING & 48 GUEST ROOMS (NORMAL, CLASS, UPPER CLASS, EXECUTIVE)
+         =================================================================== -->
+    <section id="rooms" class="section section--warm">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Room Booking &amp; Accommodation</span>
+          <h2 class="section-title">48 Rooms Across Four Thoughtful Tiers.</h2>
+          <p class="section-lead">
+            Choose from Normal, Class, Upper Class, and Executive stays—or preview any tier in
+            our interactive 360° room walkthrough above before sending your stay enquiry.
+          </p>
+        </div>
+
+        <div class="grid-4 reveal" style="margin-bottom: 2.25rem;">
+          <article class="editorial-card">
+            <div class="editorial-card__media">
+              <img src="images/room-360-normal.jpg" alt="Conceptual preview of Normal Room" loading="lazy" />
+            </div>
+            <div class="editorial-card__body">
+              <span class="editorial-card__tag">Tier 01 · Normal</span>
+              <h3 class="editorial-card__title" style="margin-top: 0.35rem;">Normal Rooms</h3>
+              <p class="editorial-card__text">Clean, quiet comfort for solo stays and transit visits. [Tariff on enquiry]</p>
+              <div class="editorial-card__footer">
+                <a href="rooms.html#tier-normal" class="btn btn--outline btn--sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__media">
+              <img src="images/rooms.jpg" alt="Conceptual preview of Class Room" loading="lazy" />
+            </div>
+            <div class="editorial-card__body">
+              <span class="editorial-card__tag">Tier 02 · Class</span>
+              <h3 class="editorial-card__title" style="margin-top: 0.35rem;">Class Rooms</h3>
+              <p class="editorial-card__text">Refined everyday warmth with extra breathing space. [Tariff on enquiry]</p>
+              <div class="editorial-card__footer">
+                <a href="rooms.html#tier-class" class="btn btn--outline btn--sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__media">
+              <img src="images/room-360-upper-class.jpg" alt="Conceptual preview of Upper Class Room" loading="lazy" />
+            </div>
+            <div class="editorial-card__body">
+              <span class="editorial-card__tag">Tier 03 · Upper Class</span>
+              <h3 class="editorial-card__title" style="margin-top: 0.35rem;">Upper Class</h3>
+              <p class="editorial-card__text">Spacious family living for multi-day stays &amp; wedding blocks. [Tariff on enquiry]</p>
+              <div class="editorial-card__footer">
+                <a href="rooms.html#tier-upper-class" class="btn btn--outline btn--sm">Explore</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__media">
+              <img src="images/room-360-executive.jpg" alt="Conceptual preview of Executive Room" loading="lazy" />
+            </div>
+            <div class="editorial-card__body">
+              <span class="editorial-card__tag">Tier 04 · Executive</span>
+              <h3 class="editorial-card__title" style="margin-top: 0.35rem;">Executive Rooms</h3>
+              <p class="editorial-card__text">Premier lounge comfort for business guests &amp; senior hosts. [Tariff on enquiry]</p>
+              <div class="editorial-card__footer">
+                <a href="rooms.html#tier-executive" class="btn btn--outline btn--sm">Explore</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="reveal" style="display: flex; flex-wrap: wrap; gap: 1rem;">
+          <a href="rooms.html" class="btn btn--primary">View Full Rooms Page</a>
+          <a href="contact.html#booking" class="btn btn--outline">Direct Room Booking Enquiry</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         E. BANQUET BOOKING & CELEBRATIONS
+         =================================================================== -->
+    <section id="banquet" class="section section--ivory">
+      <div class="container">
+        <div class="split reveal">
+          <div class="split__media">
+            <figure class="media-frame media-frame--tall">
+              <img
+                src="images/banquet.jpg"
+                alt="Conceptual architectural view of the large banquet hall arranged for a celebration"
+                loading="lazy"
+              />
+              <figcaption class="media-caption">
+                <span>Conceptual banquet hall visual — capacity details to be confirmed.</span>
+                <span class="placeholder-tag">Large Banquet Hall</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split__body">
+            <span class="eyebrow">Banquet Booking &amp; Gatherings</span>
+            <h2 class="section-title">Make Every Occasion Memorable.</h2>
+            <div class="gold-rule"></div>
+            <p class="section-lead">
+              Our large banquet hall brings warmth and grandeur to life's most meaningful gatherings—from
+              traditional weddings and auspicious rituals to milestone celebrations and corporate
+              conferences, paired with 100% pure vegetarian hospitality and 48 rooms on site.
+            </p>
+            <div class="occasion-chip-row" aria-label="Functions Hosted in Our Banquet Hall">
+              <span class="occasion-chip">Weddings &amp; Receptions</span>
+              <span class="occasion-chip">Engagement &amp; Haldi</span>
+              <span class="occasion-chip">Naming &amp; Puja Rituals</span>
+              <span class="occasion-chip">Anniversaries &amp; Birthdays</span>
+              <span class="occasion-chip">Corporate Seminars</span>
+            </div>
+            <ul class="editorial-list">
+              <li>Seamless residential celebrations combining our Large Banquet Hall with 48 guest rooms.</li>
+              <li>100% pure vegetarian custom feasts in a dignified, alcohol-free family atmosphere.</li>
+              <li><!-- EDITABLE PLACEHOLDER -->Exact seating capacity and custom event packages available upon consultation.</li>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
+              <a href="banquet.html#banquet-enquiry" class="btn btn--primary">Book / Enquire Banquet</a>
+              <a href="banquet.html" class="btn btn--outline">Explore Functions &amp; Hall</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         F. PURE VEGETARIAN DINING
+         =================================================================== -->
+    <section id="dining" class="section section--warm">
+      <div class="container">
+        <div class="split split--reverse reveal">
+          <div class="split__media">
+            <figure class="media-frame media-frame--tall">
+              <img
+                src="images/restaurant.jpg"
+                alt="Conceptual interior of the pure vegetarian family restaurant at Loharkar's Family Hotel"
+                loading="lazy"
+              />
+              <figcaption class="media-caption">
+                <span>Conceptual restaurant visual — 100% pure vegetarian dining hall.</span>
+                <span class="placeholder-tag">Pure Veg</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="split__body">
+            <span class="eyebrow">Culinary Heritage</span>
+            <h2 class="section-title">Pure Vegetarian. Full of Flavour.</h2>
+            <div class="gold-rule"></div>
+            <p class="section-lead">
+              Our general-purpose restaurant celebrates wholesome Indian vegetarian cooking in a
+              warm, family-centric dining room designed for unhurried meals together.
+            </p>
+            <div class="policy-banner" style="margin-block: 1.5rem 2rem;">
+              <h3 class="policy-banner__title">Our Pure Vegetarian &amp; Alcohol-Free Commitment</h3>
+              <p>
+                Loharkar's Family Hotel is strictly a pure vegetarian property. No non-vegetarian
+                food and no liquor or alcohol are prepared or served anywhere in the hotel.
+              </p>
+            </div>
+            <a href="dining.html" class="btn btn--primary">Discover Dining</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         G. PACKAGES FIRST, THEN OFFERS & DEALS GRID CARDS
+         =================================================================== -->
+    <section id="packages-offers" class="section section--ivory">
+      <div class="container">
+        <!-- PART 1: PACKAGES FIRST -->
+        <div class="section-header reveal">
+          <span class="eyebrow">Curated Stays &amp; Celebrations</span>
+          <h2 class="section-title">Hotel &amp; Celebration Packages</h2>
+          <p class="section-lead">
+            Thoughtfully structured stay, dining, and celebration packages tailored for families,
+            wedding hosts, and corporate travellers. Specific tariffs are customizable upon enquiry.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal" style="margin-bottom: clamp(3.5rem, 6vw, 5rem);">
+          <article class="package-card">
+            <div class="package-card__media">
+              <img src="images/room-360-upper-class.jpg" alt="Conceptual Upper Class family stay package" loading="lazy" />
+            </div>
+            <div class="package-card__body">
+              <div class="editorial-card__meta">
+                <span class="editorial-card__tag">Package 01 · Family Stay</span>
+                <span class="placeholder-tag">Editable</span>
+              </div>
+              <h3 class="editorial-card__title">Family Stay &amp; Pure Veg Dining</h3>
+              <p class="editorial-card__text">
+                Comfortable stays in our Class or Upper Class rooms paired with wholesome pure
+                vegetarian meals in our general-purpose family restaurant.
+              </p>
+              <div class="editorial-card__footer">
+                <span style="font-weight: 500; color: var(--color-maroon);">[Tariff: Upon Enquiry]</span>
+                <a href="contact.html#booking" class="btn btn--outline btn--sm">Enquire Package</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <div class="package-card__media">
+              <img src="images/banquet.jpg" alt="Conceptual residential wedding banquet package" loading="lazy" />
+            </div>
+            <div class="package-card__body">
+              <div class="editorial-card__meta">
+                <span class="editorial-card__tag">Package 02 · Celebrations</span>
+                <span class="placeholder-tag">Editable</span>
+              </div>
+              <h3 class="editorial-card__title">Wedding &amp; Residential Banquet</h3>
+              <p class="editorial-card__text">
+                Combine our Large Banquet Hall with block accommodation across our 48 rooms and
+                100% pure vegetarian wedding catering for seamless family hosting.
+              </p>
+              <div class="editorial-card__footer">
+                <span style="font-weight: 500; color: var(--color-maroon);">[Custom Quote]</span>
+                <a href="banquet.html#banquet-enquiry" class="btn btn--outline btn--sm">Enquire Package</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="package-card">
+            <div class="package-card__media">
+              <img src="images/room-360-executive.jpg" alt="Conceptual Executive Room corporate package" loading="lazy" />
+            </div>
+            <div class="package-card__body">
+              <div class="editorial-card__meta">
+                <span class="editorial-card__tag">Package 03 · Business &amp; MICE</span>
+                <span class="placeholder-tag">Editable</span>
+              </div>
+              <h3 class="editorial-card__title">Corporate Stay &amp; Conference</h3>
+              <p class="editorial-card__text">
+                Executive Room stays paired with banquet seminar hosting and pure vegetarian
+                working lunches for Nagpur and MIHAN business delegations.
+              </p>
+              <div class="editorial-card__footer">
+                <span style="font-weight: 500; color: var(--color-maroon);">[Corporate Quote]</span>
+                <a href="offers.html" class="btn btn--outline btn--sm">All Packages</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- PART 2: OFFERS & DEALS GRID CARDS -->
+        <div class="section-header reveal">
+          <span class="eyebrow">Seasonal &amp; Direct Privileges</span>
+          <h2 class="section-title">Offers &amp; Deals</h2>
+          <p class="section-lead">
+            Direct enquiry privileges and seasonal offers—update terms, validity dates, and
+            applicable benefits easily once your opening calendar is finalized.
+          </p>
+        </div>
+
+        <div class="grid-4 reveal">
+          <article class="offer-card">
+            <span class="offer-card__badge">Direct Enquiry Deal</span>
+            <h3 class="offer-card__title">Direct Stay Privilege</h3>
+            <p class="offer-card__text">
+              <!-- EDITABLE PLACEHOLDER -->
+              [Editable Offer Description: Special direct-enquiry consideration on Normal, Class,
+              Upper Class &amp; Executive bookings.]
+            </p>
+            <div class="offer-card__meta">
+              <span class="offer-card__validity">[Validity &amp; Terms: To Be Confirmed]</span>
+              <a href="contact.html#booking" class="btn btn--primary btn--sm">Enquire Deal</a>
+            </div>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-card__badge">Group Block</span>
+            <h3 class="offer-card__title">Multi-Room Family Deal</h3>
+            <p class="offer-card__text">
+              <!-- EDITABLE PLACEHOLDER -->
+              [Editable Offer Description: Preferred group arrangements when booking multiple
+              rooms across our 48-room inventory.]
+            </p>
+            <div class="offer-card__meta">
+              <span class="offer-card__validity">[Validity &amp; Terms: To Be Confirmed]</span>
+              <a href="contact.html#booking" class="btn btn--primary btn--sm">Enquire Deal</a>
+            </div>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-card__badge">Banquet Privilege</span>
+            <h3 class="offer-card__title">Early Celebration Offer</h3>
+            <p class="offer-card__text">
+              <!-- EDITABLE PLACEHOLDER -->
+              [Editable Offer Description: Advance date-enquiry benefit for pure vegetarian
+              weddings, engagements &amp; family functions.]
+            </p>
+            <div class="offer-card__meta">
+              <span class="offer-card__validity">[Validity &amp; Terms: To Be Confirmed]</span>
+              <a href="banquet.html#banquet-enquiry" class="btn btn--primary btn--sm">Enquire Deal</a>
+            </div>
+          </article>
+
+          <article class="offer-card">
+            <span class="offer-card__badge">Weekday &amp; Day Use</span>
+            <h3 class="offer-card__title">Day-Use &amp; Weekday Deal</h3>
+            <p class="offer-card__text">
+              <!-- EDITABLE PLACEHOLDER -->
+              [Editable Offer Description: Flexible day-use or mid-week business traveller terms
+              for Nagpur transit &amp; corporate visits.]
+            </p>
+            <div class="offer-card__meta">
+              <span class="offer-card__validity">[Validity &amp; Terms: To Be Confirmed]</span>
+              <a href="offers.html" class="btn btn--primary btn--sm">View All Deals</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         I. UPCOMING ROOFTOP CAFÉ — COMING SOON
+         =================================================================== -->
+    <section id="rooftop-cafe" class="section section--maroon">
+      <div class="container">
+        <div class="coming-soon-panel reveal">
+          <div>
+            <span class="status-badge">Coming Soon</span>
+            <h2 class="section-title" style="margin-top: 1rem;">The Upcoming Rooftop Café</h2>
+            <p class="section-lead">
+              An open-air rooftop café is planned as a serene evening retreat at Loharkar's Family
+              Hotel—bringing light pure vegetarian refreshments, warm conversations, and open-sky
+              views over the Nagpur horizon.
+            </p>
+          </div>
+          <div class="coming-soon-panel__aside">
+            <p class="eyebrow">Development Status</p>
+            <p style="color: var(--color-ivory-muted); margin-bottom: 1.25rem;">
+              Currently upcoming and not yet open for service. Opening dates and menu offerings
+              will be announced here once confirmed.
+            </p>
+            <a href="dining.html#rooftop" class="btn btn--outline-ivory btn--sm">Read Dining Overview</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         J. GUEST SERVICES AND FACILITIES
+         =================================================================== -->
+    <section id="facilities" class="section section--ivory">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Guest Experience</span>
+          <h2 class="section-title">Guest Services &amp; Facilities</h2>
+          <p class="section-lead">
+            We believe in complete clarity for our guests: below is a transparent distinction
+            between our core property offerings and proposed guest services under consideration.
+          </p>
+        </div>
+
+        <div class="services-columns reveal">
+          <div class="service-panel">
+            <span class="status-badge status-badge--solid">Core Property Offerings</span>
+            <div class="service-list">
+              <div class="service-item">
+                <h3 class="service-item__title">48 Comfortable Guest Rooms</h3>
+                <p class="service-item__desc">Planned across a tranquil, alcohol-free green building property.</p>
+              </div>
+              <div class="service-item">
+                <h3 class="service-item__title">General-Purpose Pure Vegetarian Restaurant</h3>
+                <p class="service-item__desc">100% pure vegetarian dining with zero non-vegetarian food or alcohol.</p>
+              </div>
+              <div class="service-item">
+                <h3 class="service-item__title">Large Banquet Hall</h3>
+                <p class="service-item__desc">Dedicated event space for weddings, family celebrations, and meetings.</p>
+              </div>
+              <div class="service-item">
+                <h3 class="service-item__title">On-Site Parking Assistance <span class="placeholder-tag">Details TBD</span></h3>
+                <p class="service-item__desc">Dedicated guest vehicle arrival and parking arrangements at the property.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="service-panel service-panel--proposed">
+            <span class="status-badge status-badge--proposed">Proposed Future Services · Not Yet Operational</span>
+            <div class="service-list">
+              <div class="service-item">
+                <h3 class="service-item__title">Car Rental Partnerships &amp; Pickup / Drop</h3>
+                <p class="service-item__desc">Proposed coordination for railway station, airport transfers, and hired vehicles.</p>
+              </div>
+              <div class="service-item">
+                <h3 class="service-item__title">Local Sightseeing &amp; Tourist Guidance</h3>
+                <p class="service-item__desc">Proposed travel desk support for Nagpur heritage tours and wildlife reserve trips.</p>
+              </div>
+              <div class="service-item">
+                <h3 class="service-item__title">Business Traveller Assistance</h3>
+                <p class="service-item__desc">Proposed corporate desk support, quiet meeting coordination, and workspace amenities.</p>
+              </div>
+              <div class="service-item">
+                <h3 class="service-item__title">Rooftop Café (Coming Soon)</h3>
+                <p class="service-item__desc">Planned future open-air dining space; opening schedule to be announced.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reveal" style="margin-top: 2rem;">
+          <a href="facilities.html" class="btn btn--outline">Explore All Facilities &amp; Nagpur Guide</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         K. TESTIMONIALS (EDITABLE PLACEHOLDERS — ZERO FAKE REVIEWS)
+         =================================================================== -->
+    <section id="testimonials" class="section section--warm">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow eyebrow--center">Guest Voices</span>
+          <h2 class="section-title">Reflections From Our Guests</h2>
+          <p class="section-lead">
+            We publish only genuine, verified feedback from guests who have stayed or celebrated
+            with us. The spaces below are reserved for future guest stories.
+          </p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="editorial-card">
+            <div class="editorial-card__body">
+              <div class="editorial-card__meta">
+                <span class="placeholder-tag">Testimonial Placeholder 01</span>
+              </div>
+              <h3 class="editorial-card__title">Family Stay Review</h3>
+              <p class="editorial-card__text">
+                <!-- EDITABLE PLACEHOLDER -->
+                "[Verified guest quote regarding family room comfort, peaceful green-building
+                ambience, and warm reception will be placed here once guests check in.]"
+              </p>
+              <div class="editorial-card__footer">
+                <span style="font-size: 0.84rem; color: var(--color-charcoal-soft);">[Guest Name · City — Pending]</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__body">
+              <div class="editorial-card__meta">
+                <span class="placeholder-tag">Testimonial Placeholder 02</span>
+              </div>
+              <h3 class="editorial-card__title">Pure Vegetarian Dining</h3>
+              <p class="editorial-card__text">
+                <!-- EDITABLE PLACEHOLDER -->
+                "[Verified guest feedback about our pure vegetarian restaurant, traditional Indian
+                hospitality, and alcohol-free dining experience will appear here.]"
+              </p>
+              <div class="editorial-card__footer">
+                <span style="font-size: 0.84rem; color: var(--color-charcoal-soft);">[Guest Name · City — Pending]</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="editorial-card">
+            <div class="editorial-card__body">
+              <div class="editorial-card__meta">
+                <span class="placeholder-tag">Testimonial Placeholder 03</span>
+              </div>
+              <h3 class="editorial-card__title">Banquet &amp; Celebrations</h3>
+              <p class="editorial-card__text">
+                <!-- EDITABLE PLACEHOLDER -->
+                "[Verified feedback from families and organisers hosting weddings, ceremonies, or
+                corporate gatherings in our banquet hall will be displayed here.]"
+              </p>
+              <div class="editorial-card__footer">
+                <span style="font-size: 0.84rem; color: var(--color-charcoal-soft);">[Host Name · Occasion — Pending]</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BOOKING ENQUIRY CALLOUT
+         =================================================================== -->
+    <section class="section section--charcoal">
+      <div class="container container--narrow" style="text-align: center;">
+        <div class="reveal">
+          <span class="eyebrow eyebrow--center">Plan Your Visit</span>
+          <h2 class="section-title">Enquire About Your Stay or Celebration</h2>
+          <p class="section-lead" style="margin-inline: auto; margin-bottom: 2rem;">
+            Share your preferred dates for accommodation among our 48 rooms or send an enquiry for
+            a pure vegetarian celebration in our banquet hall.
+          </p>
+          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+            <a href="contact.html#booking" class="btn btn--gold">Send Stay Enquiry</a>
+            <a href="banquet.html#banquet-enquiry" class="btn btn--outline-ivory">Banquet Enquiry</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       3D DOOR PORTAL & LIVE 360-DEGREE ROOM VIRTUAL TOUR OVERLAY
+       ===================================================================== -->
+  <div id="door-tour-overlay" class="door-tour-overlay" role="dialog" aria-modal="true" aria-label="360-Degree Room Virtual Tour" aria-hidden="true">
+    <!-- 360-Degree Interactive Panorama Stage -->
+    <div class="pano-stage" id="pano-stage" data-tier="normal">
+      <div class="pano-viewport" id="pano-viewport">
+        <div class="pano-track" id="pano-track">
+          <div class="pano-tile" data-pano-tile></div>
+          <div class="pano-tile pano-tile--mirrored" data-pano-tile></div>
+          <div class="pano-tile" data-pano-tile></div>
+          <div class="pano-tile pano-tile--mirrored" data-pano-tile></div>
+        </div>
+      </div>
+      <div class="pano-vignette" aria-hidden="true"></div>
+    </div>
+
+    <!-- Top HUD: 4 Room Tier Switcher + Close -->
+    <div class="pano-hud-top">
+      <div class="pano-tier-pills" role="group" aria-label="Switch 360 Room Tier">
+        <button type="button" class="pano-tier-btn" data-pano-tier="normal">01 · Normal</button>
+        <button type="button" class="pano-tier-btn" data-pano-tier="class">02 · Class</button>
+        <button type="button" class="pano-tier-btn" data-pano-tier="upper-class">03 · Upper Class</button>
+        <button type="button" class="pano-tier-btn" data-pano-tier="executive">04 · Executive</button>
+      </div>
+      <div class="pano-top-actions">
+        <button type="button" class="pano-icon-btn" id="pano-close-btn" aria-label="Exit 360 room tour">Exit Room &times;</button>
+      </div>
+    </div>
+
+    <!-- Bottom HUD: Room Info, 360 Drag Controls & Enquiry Action -->
+    <div class="pano-hud-bottom">
+      <div class="pano-info-bar">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.35rem;" id="pano-eyebrow">Demo 360° Room Experience</span>
+          <h2 class="pano-room-title" id="pano-room-title">Normal Room</h2>
+          <p class="pano-room-meta" id="pano-room-meta">Drag horizontally or use arrows to look around 360° · Pure vegetarian sanctuary.</p>
+        </div>
+
+        <div class="pano-controls-group">
+          <span class="pano-compass" id="pano-compass">360° View · 0°</span>
+          <button type="button" class="pano-icon-btn" id="pano-left-btn" aria-label="Look left">&larr;</button>
+          <button type="button" class="pano-icon-btn" id="pano-right-btn" aria-label="Look right">&rarr;</button>
+          <button type="button" class="pano-icon-btn" id="pano-zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" class="pano-icon-btn" id="pano-zoom-out" aria-label="Zoom out">&minus;</button>
+          <button type="button" class="btn btn--gold btn--sm" id="pano-enquire-btn">Enquire This Room</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Smooth Champagne-Ivory Silk Curtain Panels Opening From Middle -->
+    <div class="door-portal" aria-hidden="true">
+      <div class="door-leaf door-leaf--left">
+        <svg class="curtain-tieback curtain-tieback--left" viewBox="0 0 180 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldCordL" x1="0" y1="0" x2="180" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#D9BC7C" />
+              <stop offset="50%" stop-color="#B89555" />
+              <stop offset="100%" stop-color="#7D5E2C" />
+            </linearGradient>
+          </defs>
+          <path d="M0 18 C32 54, 68 78, 108 92" stroke="url(#goldCordL)" stroke-width="7" stroke-linecap="round" />
+          <path d="M0 24 C32 60, 68 84, 108 96" stroke="#F4E2B4" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round" />
+          <circle cx="110" cy="95" r="9" fill="url(#goldCordL)" stroke="#F4E2B4" stroke-width="1.5" />
+          <ellipse cx="110" cy="112" rx="10" ry="6" fill="url(#goldCordL)" />
+          <path d="M97 118 L123 118 L131 198 C122 204, 115 204, 110 202 C105 204, 98 204, 89 198 Z" fill="url(#goldCordL)" />
+          <path d="M103 122 L99 196 M110 122 L110 198 M117 122 L121 196" stroke="#F4E2B4" stroke-width="1.4" stroke-opacity="0.7" />
+        </svg>
+      </div>
+      <div class="door-leaf door-leaf--right">
+        <svg class="curtain-tieback curtain-tieback--right" viewBox="0 0 180 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="goldCordR" x1="0" y1="0" x2="180" y2="120" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#D9BC7C" />
+              <stop offset="50%" stop-color="#B89555" />
+              <stop offset="100%" stop-color="#7D5E2C" />
+            </linearGradient>
+          </defs>
+          <path d="M0 18 C32 54, 68 78, 108 92" stroke="url(#goldCordR)" stroke-width="7" stroke-linecap="round" />
+          <path d="M0 24 C32 60, 68 84, 108 96" stroke="#F4E2B4" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round" />
+          <circle cx="110" cy="95" r="9" fill="url(#goldCordR)" stroke="#F4E2B4" stroke-width="1.5" />
+          <ellipse cx="110" cy="112" rx="10" ry="6" fill="url(#goldCordR)" />
+          <path d="M97 118 L123 118 L131 198 C122 204, 115 204, 110 202 C105 204, 98 204, 89 198 Z" fill="url(#goldCordR)" />
+          <path d="M103 122 L99 196 M110 122 L110 198 M117 122 L121 196" stroke="#F4E2B4" stroke-width="1.4" stroke-opacity="0.7" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="door-center-crest" aria-hidden="true">
+      <span class="door-center-crest__eyebrow">Loharkar's Family Hotel · Nagpur</span>
+      <div class="door-center-crest__title" id="door-crest-title">Entering Your Room…</div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       L. FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-mark" style="margin-bottom: 1rem;">
+            <svg class="brand-mark__emblem" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="2" y="2" width="36" height="36" stroke="currentColor" stroke-width="1.25" />
+              <path d="M12 28V14L20 9L28 14V28" stroke="currentColor" stroke-width="1.25" />
+              <path d="M16.5 28V20H23.5V28" stroke="currentColor" stroke-width="1.25" />
+              <circle cx="20" cy="14.5" r="1.5" fill="currentColor" />
+            </svg>
+            <span class="brand-mark__text">
+              <span class="brand-mark__title">Loharkar's</span>
+              <span class="brand-mark__sub">Family Hotel · Nagpur</span>
+            </span>
+          </a>
+          <p class="footer-text">
+            "Experience Indian Hospitality. Discover Nagpur."<br />
+            A 48-room green-building sanctuary offering 100% pure vegetarian dining, a large
+            banquet hall, and warm alcohol-free family hospitality.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore Hotel</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="rooms.html" class="footer-link">48 Guest Rooms</a></li>
+            <li><a href="dining.html" class="footer-link">Pure Vegetarian Dining</a></li>
+            <li><a href="banquet.html" class="footer-link">Banquet &amp; Events</a></li>
+            <li><a href="offers.html" class="footer-link">Packages &amp; Offers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Facilities &amp; Nagpur</h3>
+          <ul class="footer-links">
+            <li><a href="facilities.html" class="footer-link">Facilities &amp; Explore Nagpur</a></li>
+            <li><a href="dining.html#rooftop" class="footer-link">Rooftop Café (Coming Soon)</a></li>
+            <li><a href="contact.html#booking" class="footer-link">Stay Booking Enquiry</a></li>
+            <li><a href="contact.html" class="footer-link">Contact &amp; Map</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Details</h3>
+          <p class="footer-text">
+            <!-- EDITABLE PLACEHOLDERS -->
+            <strong>Address:</strong> [Hotel Street Address, Nagpur Region, Maharashtra — To Be Confirmed]<br />
+            <strong>Phone:</strong> [+91 XXXX-XXXXXX — Placeholder]<br />
+            <strong>Email:</strong> [info@loharkarsfamilyhotel.example — Placeholder]
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Loharkar's Family Hotel, Nagpur. All rights reserved.</span>
+        <span>Pure Vegetarian · No Non-Veg · No Alcohol</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
